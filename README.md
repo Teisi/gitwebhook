@@ -38,6 +38,10 @@ Use the following steps to set up a new gitwebhook on your github (or bitbucket)
 3. Copy configuration file and htaccess so you can use them:
 
    ```
+   cp configs/config_example.json ../env/gitwebhook_config.json && cp .htaccess_example .htaccess && chmod 600 ../env/gitwebhook_config.json
+   ```
+   or config within your webroot:
+   ```
    cp configs/config_example.json configs/config.json && cp .htaccess_example .htaccess && chmod 600 configs/config.json
    ```
 
