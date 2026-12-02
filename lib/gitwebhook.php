@@ -1,13 +1,13 @@
 <?php
 class Gitwebhook
 {
-    private $config,$configName;
+    private $config, $configName;
     private $secret;
-    private $repository,$branch;
+    private $repository, $branch;
     private $deployDir;
     private $gitOutput;
-    private $data,$event,$delivery;
-    private $mail,$mailSubject;
+    private $data, $event, $delivery;
+    private $mail, $mailSubject;
     private $linuxUser;
     private $debug;
 
@@ -148,9 +148,9 @@ class Gitwebhook
         if($validate) {
             return true;
         } else {
-            if($lock){
-            // Write new Lock with Lock Number
-            file_put_contents($lockFile, print_r(($lockNum+1),true), LOCK_EX);
+            if($lock) {
+                // Write new Lock with Lock Number
+                file_put_contents($lockFile, print_r(($lockNum+1), true), LOCK_EX);
             }
             return false;
         }

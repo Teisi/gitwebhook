@@ -3,7 +3,7 @@
 require_once(__DIR__."/lib/gitwebhook.php");
 
 // Config / Default Settings
-$configFile = __DIR__."/configs/config.json";
+$configFile = file_exists(__DIR__ . "/../env/gitwebhook_config.json") ? __DIR__ . "/../env/gitwebhook_config.json" : __DIR__ . "/configs/config.json";
 
 if(!file_exists($configFile)) {
     $errMsg = "[ERROR]: The Gitwebhook Config File ({$configFile}) doesn't exist (or the path is not accessible)!";
