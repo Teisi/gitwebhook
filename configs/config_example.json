@@ -1,12 +1,23 @@
 {
-	"example.com": {
-		"git_repository":"git@github.com:<username>/<repository>",
-		"git_branch":"master",
-		"git_secret":"XXXXXXXX",
-		"deployDir":"/var/www/example.com/httpdocs",
-		"mail":"mail@example.com",
-		"mailSubject":"Gitwebhook - {{subject}}",
-		"linux_user":"",
-		"debug":"0"
-	}
+    "example.com": {
+        "git_repository": "git@github.com:<username>/<repository>.git",
+        "git_branch": "master",
+        "git_secret": "<long random string, e.g. from: openssl rand -hex 32>",
+        "deployDir": "/var/www/example.com/httpdocs",
+        "git_dir": "/var/www/example.com/git-data",
+        "git_clean": "0",
+        "ssh_key": "",
+        "mail": "mail@example.com",
+        "mailSubject": "Gitwebhook - {{subject}}",
+        "linux_user": "",
+        "debug": "0"
+    },
+    "staging.example.com": {
+        "git_repository": "git@github.com:<username>/<repository>.git",
+        "git_branch": "develop",
+        "git_secret": "<long random string, e.g. from: openssl rand -hex 32>",
+        "deployDir": "/var/www/staging.example.com/httpdocs",
+        "mail": "mail@example.com",
+        "mailSubject": "Gitwebhook (Staging) - {{subject}}"
+    }
 }
